@@ -2,7 +2,11 @@
 
 Technology should adapt to people.
 
-I became a developer and engineer because I have firsthand experience with inaccessible systems. My goal is to turn that experience into tools that help people learn, work, and act independently.
+I’m Allen Horn. I became a developer and engineer because I know firsthand what inaccessible systems cost. An inaccessible IT program stretched a two-year degree into almost seven years. I kept going and graduated with high honors.
+
+In my book in progress, [The Cognitive Tax](https://beyond-the-visible-allen-prototype.allen40213.chatgpt.site/the-cognitive-tax), I describe the extra time, attention, and effort people spend making inaccessible information usable before the actual learning or work can begin. That includes reconstructing a screen demonstration while the explanation keeps moving.
+
+Those experiences shape what I build. My goal is to remove that burden so people can spend their energy learning, contributing, and doing their jobs independently.
 
 ## Why this project exists
 
