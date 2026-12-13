@@ -18,18 +18,22 @@ I’m developing toward accessible workflows for **blind and low-vision people**
 
 ## Current project
 
-My main project is an accessibility-focused fork of [Microsoft Skill Recorder](https://github.com/microsoft/skill-recorder). The goal is to preserve the actions, explanations, and decisions in a demonstration, then use that context to engineer dependable, accessible automation.
+I’m building [**Sentinel AE (Accessibility Engine)**](https://github.com/allen40213/sentinel-ae), an open-source, voice-first accessibility tool. As a blind, low-vision developer, I want to choose what I hear first, understand what changed and take the next step without losing my place.
 
-**Status: early development.** The project repository, first demonstration, and verified improvements will be linked here as they become available. Microsoft’s original project is the foundation; this is an independent effort.
+When an instructor asks, “Any questions?”, I want to be ready to ask mine. If I hear “Send the incomplete application back,” I might need to know **who gets it**. Sentinel can draft a first-person question, show me the passage it came from and save the meeting in a connected Obsidian vault so I can find it again.
 
-## The longer-term vision
+The [local development preview](https://github.com/allen40213/sentinel-ae#test-with-your-own-api-key) also includes voice and text interaction, personal access preferences, a dedicated browser and reusable skill instructions. [Explore the interface and its text descriptions](https://github.com/allen40213/sentinel-ae/blob/main/docs/UI-GALLERY.md) or [see what’s been tested](https://github.com/allen40213/sentinel-ae/blob/main/docs/STATUS.md).
 
-Observe a demonstration, understand its decisions, investigate available tools, engineer an automation, validate the result, and deliver an accessible workflow. Each capability will need to be built and tested.
+## Where I’m taking Sentinel
+
+When a system blocks me, I want Sentinel to help me finish the task now. Then, if I approve, it should give the right developer a reproducible example and a suggested repair. I want to be able to come back and check whether the fix works with the tools I use.
+
+Learning repeatable workflows from demonstrations is one part of that larger goal. I’m also working toward contextual screen reading, more accessible computer control and support for remote work environments such as Citrix. These are development goals. I welcome people who can help test them.
 
 ## Help shape the project
 
 I welcome accessibility testers, developers, and workflow or assistive technology specialists.
 
-[Share an accessibility barrier or offer to collaborate](https://github.com/allen40213/allen40213/issues). Describe the task, what gets in the way, and what a useful result would look like.
+[Help build Sentinel AE](https://github.com/allen40213/sentinel-ae/blob/main/CONTRIBUTING.md) or [report an access barrier](https://github.com/allen40213/sentinel-ae/issues/new?template=access-barrier.md). Describe the task, what gets in the way, and what a useful result would look like. Please leave out private records, credentials and workplace screenshots.
 
 Follow along for development updates, demonstrations, and opportunities to contribute.
